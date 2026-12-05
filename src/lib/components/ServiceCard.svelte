@@ -1,36 +1,47 @@
 <script lang="ts">
   interface Props {
-    number: string;
+    number?: string;
     title: string;
     description: string;
-    features?: string[];
+    href: string;
+    variant?: 'lead' | 'compact';
   }
 
-  let { number, title, description, features = [] }: Props = $props();
+  let { number, title, description, href, variant = 'lead' }: Props = $props();
 </script>
 
-<article class="card">
-  <span class="card-number">{number}</span>
-  <h3>{title}</h3>
-  <div class="card-rule"></div>
-  <p>{description}</p>
-  {#if features.length > 0}
-    <ul class="features">
-      {#each features as feature}
-        <li>{feature}</li>
-      {/each}
-    </ul>
+<a {href} class="card" class:compact={variant === 'compact'}>
+  {#if number && variant === 'lead'}
+    <span class="card-number">{number}</span>
   {/if}
-</article>
+  <div class="card-header">
+    <h3>{title}</h3>
+    <span class="card-arrow" aria-hidden="true">-&gt;</span>
+  </div>
+  {#if variant === 'lead'}
+    <div class="card-rule"></div>
+  {/if}
+  <p>{description}</p>
+</a>
 
 <style>
   .card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
     background: var(--bg-card);
     border: 1px solid var(--border);
     border-radius: 4px;
     padding: 2rem;
     transition: all 0.3s ease;
     position: relative;
+    text-decoration: none;
+    color: inherit;
+  }
+
+  .card.compact {
+    padding: 1.5rem;
+    background: var(--bg-elevated);
   }
 
   .card:hover {
@@ -38,6 +49,7 @@
     background: var(--bg-card-hover);
     transform: translateY(-2px);
     box-shadow: var(--shadow-md);
+    color: inherit;
   }
 
   .card-number {
@@ -45,14 +57,22 @@
     font-size: var(--text-3xl);
     font-weight: 700;
     color: var(--accent);
-    opacity: 0.4;
+    opacity: 0.45;
     line-height: 1;
     display: block;
     margin-bottom: 1.25rem;
+    transition: opacity 0.3s ease;
   }
 
   .card:hover .card-number {
-    opacity: 0.7;
+    opacity: 0.85;
+  }
+
+  .card-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1rem;
   }
 
   h3 {
@@ -62,6 +82,30 @@
     margin-bottom: 0.75rem;
     color: var(--text-primary);
     letter-spacing: -0.01em;
+    transition: color 0.2s ease;
+  }
+
+  .card.compact h3 {
+    font-size: var(--text-base);
+    margin-bottom: 0.5rem;
+  }
+
+  .card:hover h3 {
+    color: var(--accent-bright);
+  }
+
+  .card-arrow {
+    font-family: var(--font-mono);
+    font-size: var(--text-xs);
+    color: var(--text-muted);
+    flex-shrink: 0;
+    padding-top: 0.25rem;
+    transition: color 0.2s ease, transform 0.2s ease;
+  }
+
+  .card:hover .card-arrow {
+    color: var(--accent);
+    transform: translateX(3px);
   }
 
   .card-rule {
@@ -75,38 +119,18 @@
 
   .card:hover .card-rule {
     width: 48px;
-    opacity: 0.8;
+    opacity: 0.85;
   }
 
   p {
     color: var(--text-secondary);
     line-height: 1.7;
-    margin-bottom: 1.5rem;
+    margin: 0;
     font-size: var(--text-sm);
   }
 
-  .features {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem;
-  }
-
-  .features li {
-    font-family: var(--font-mono);
-    font-size: 0.7rem;
-    color: var(--text-muted);
-    padding: 0.3rem 0.65rem;
-    border: 1px solid var(--border);
-    border-radius: 2px;
-    transition: all 0.2s ease;
-    letter-spacing: 0.02em;
-  }
-
-  .features li:hover {
-    color: var(--accent);
-    border-color: var(--border-accent);
+  .card.compact p {
+    font-size: var(--text-sm);
+    line-height: 1.6;
   }
 </style>

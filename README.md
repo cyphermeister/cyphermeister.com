@@ -1,29 +1,28 @@
 # Cyphermeister Website
 
-This is the [official website for Cyphermeister LLC](https://cyphermeister.com),
-a consulting firm specializing in distributed systems and cryptography protocols.
+Static website for [Cyphermeister LLC](https://cyphermeister.com). Cyphermeister secures AI systems and the software, infrastructure and cryptography around them: hands-on assessment, red teaming and practical policy.
 
 ## Tech Stack
 
-- **Svelte 5**: The latest version of the Svelte framework.
-- **Vite**: Build tool.
-- **Vanilla CSS**: Custom premium styling.
+- **Svelte 5 & SvelteKit**: Prerendered static site using `@sveltejs/adapter-static`.
+- **Vite**: Build tool and local development server.
+- **Vanilla CSS**: Custom styling in `src/app.css`.
 
 ## Development
 
-To start the development server:
-
 ```bash
+npm install
 npm run dev
 ```
 
-## Building
-
-To create a production build:
+## Validation & Building
 
 ```bash
+npm run check
 npm run build
 ```
+
+Production builds output static files to `build/` and deploy to GitHub Pages on push to `main`.
 
 ## License
 

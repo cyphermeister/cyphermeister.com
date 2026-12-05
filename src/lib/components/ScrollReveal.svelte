@@ -11,6 +11,11 @@
   let el: HTMLDivElement;
 
   $effect(() => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      visible = true;
+      return;
+    }
+
     const observer = new IntersectionObserver(
       (entries) => {
         if (entries[0].isIntersecting) {
@@ -47,5 +52,13 @@
   .reveal.visible {
     opacity: 1;
     transform: none;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .reveal {
+      opacity: 1;
+      transform: none;
+      transition: none;
+    }
   }
 </style>

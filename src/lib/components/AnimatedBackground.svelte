@@ -68,4 +68,11 @@
     50% { transform: translate(-10px, 20px); }
     75% { transform: translate(15px, 10px); }
   }
+
+  @media (prefers-reduced-motion: reduce) {
+    .glow-1,
+    .glow-2 {
+      animation: none;
+    }
+  }
 </style>
