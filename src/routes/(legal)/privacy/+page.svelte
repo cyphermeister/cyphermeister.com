@@ -21,7 +21,7 @@
 
 <LegalDocument
   title={legalDocuments.privacy.title}
-  description="How Cyphermeister handles personal information on cyphermeister.com and across its AI security, red team harness, pentesting, audit, and security services."
+  description="How Cyphermeister handles personal information on cyphermeister.com across AI security, pentesting, audit and related security services, and AI red team harness products."
   lastUpdated={legalDocuments.privacy.lastUpdated}
   {sections}
 >
