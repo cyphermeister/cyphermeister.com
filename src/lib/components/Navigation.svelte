@@ -170,7 +170,6 @@
           class:open={servicesOpen}
           role="region"
           aria-label="Services"
-          onkeydown={handleMenuKeydown}
         >
           <ul class="dropdown-group">
             {#each LEAD_SERVICES as service}
@@ -180,6 +179,7 @@
                   class:active={pathname === service.href}
                   aria-current={pathname === service.href ? 'page' : undefined}
                   onclick={() => (servicesOpen = false)}
+                  onkeydown={handleMenuKeydown}
                 >
                   {service.name}
                 </a>
@@ -198,6 +198,7 @@
                   class:active={pathname === service.href}
                   aria-current={pathname === service.href ? 'page' : undefined}
                   onclick={() => (servicesOpen = false)}
+                  onkeydown={handleMenuKeydown}
                 >
                   {service.name}
                 </a>
