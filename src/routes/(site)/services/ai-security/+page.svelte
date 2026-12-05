@@ -28,7 +28,7 @@
   title="AI Security Consulting | Cyphermeister"
   description="Threat modeling, security review and control design for AI systems, agents and integrations. Risk register and tested controls."
   h1="Secure the AI you build and the AI you adopt"
-  subhead="Cyphermeister LLC maps how AI systems, agents and tools touch code, data and infrastructure, then designs and tests the controls that keep them safe."
+  subhead="Cyphermeister maps how AI systems, agents and tools touch code, data and infrastructure, then designs and tests the controls that keep them safe."
   intro="An AI system's risk is set by what it can read, call and change. Cyphermeister maps that reach, tests it, and designs controls engineers can implement."
   primaryCta={{ label: 'Request an AI security review', href: '/contact' }}
   secondaryCta={{ label: 'See the approach', href: '/approach' }}

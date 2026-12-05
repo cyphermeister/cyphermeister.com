@@ -21,7 +21,7 @@
   title="Enterprise AI Security Policy and Governance | Cyphermeister"
   description="AI acceptable-use and data-handling policies, intake and approval, risk templates, incident playbooks and audit evidence, tested on real use cases."
   h1="AI security policy and process your teams will actually follow"
-  subhead="Cyphermeister LLC turns AI risk into short policies, clear approval paths and repeatable processes that scale across the organization."
+  subhead="Cyphermeister turns AI risk into short policies, clear approval paths and repeatable processes that scale across the organization."
   intro="Cyphermeister writes short policies and working processes, then tests them against real use cases before handover."
   primaryCta={{ label: 'Build an AI security program', href: '/contact' }}
   secondaryCta={{ label: 'Request a policy review', href: '/contact' }}

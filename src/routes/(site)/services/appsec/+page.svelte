@@ -21,7 +21,7 @@
   description="Threat modeling, secure design review and AI-assisted code review inside the engineering workflow. Findings triaged by exploitability into sprints."
   h1="Application security that fits how your engineers ship"
   subhead="Threat modeling, secure design reviews and AI-assisted code review, embedded in the development workflow instead of bolted on at the end."
-  intro="Cyphermeister LLC works inside the engineering process: design reviews with the engineers, review on pull requests, findings in the backlog."
+  intro="Cyphermeister works inside the engineering process: design reviews with the engineers, review on pull requests, findings in the backlog."
   primaryCta={{ label: 'Plan an AppSec engagement', href: '/contact' }}
 />
 

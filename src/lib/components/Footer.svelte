@@ -53,7 +53,7 @@
 
       <div class="footer-col">
         <h4>Legal</h4>
-        <!-- TODO(owner): Replace /privacy and /terms with counsel-drafted text. Privacy must cover the contact form fields and email, including requests for a PGP key or Signal contact. -->
+        <!-- Note: /privacy and /terms reflect an owner-requested scope and voice update, not a counsel draft. -->
         <ul>
           {#each legalLinks as link}
             <li><a href={link.href}>{link.label}</a></li>

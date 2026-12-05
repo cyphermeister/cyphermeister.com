@@ -21,7 +21,7 @@
   title="Infrastructure Security Assessment | Cyphermeister"
   description="Hardening reviews of cloud accounts, containers, CI/CD and GitOps paths, edge and network controls, identity, secrets and source-control orgs."
   h1="Infrastructure security assessments that harden the whole delivery path"
-  subhead="From cloud accounts to the deployment pipeline, Cyphermeister LLC finds the exposure attackers look for and helps close it."
+  subhead="From cloud accounts to the deployment pipeline, Cyphermeister finds the exposure attackers look for and helps close it."
   intro="Cyphermeister reviews how infrastructure is configured and who or what can change it, then tests the paths that look weak."
   primaryCta={{ label: 'Request an infrastructure assessment', href: '/contact' }}
 />

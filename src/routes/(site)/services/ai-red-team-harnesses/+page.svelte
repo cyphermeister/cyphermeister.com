@@ -5,10 +5,10 @@
 
 <ServicePageHero
   title="AI Red Team Harnesses | Cyphermeister"
-  description="Custom, repeatable AI red team harnesses from Cyphermeister LLC that probe AI systems and code and keep reviewers on the highest-value findings."
+  description="Custom, repeatable AI red team harnesses from Cyphermeister that probe AI systems and code and keep reviewers on the highest-value findings."
   h1="AI red team harnesses built around your systems"
   subhead="Custom, repeatable harnesses that probe AI systems and code, keeping human reviewers on the highest-value findings."
-  intro="Cyphermeister LLC offers AI red team harnesses for the systems an organization builds or runs."
+  intro="Cyphermeister offers AI red team harnesses for the systems an organization builds or runs."
   primaryCta={{ label: 'Discuss AI red team harnesses', href: '/contact' }}
 />
 

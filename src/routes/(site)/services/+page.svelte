@@ -109,7 +109,7 @@
 
         <aside class="unsure-card">
           <h2>Still unsure</h2>
-          <p>Describe the system and Cyphermeister LLC will point to the service that fits.</p>
+          <p>Describe the system and Cyphermeister will point to the service that fits.</p>
           <a href="/contact" class="btn-primary">Request a scoping call</a>
         </aside>
       </div>

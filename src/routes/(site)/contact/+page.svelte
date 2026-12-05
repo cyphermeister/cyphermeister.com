@@ -3,7 +3,7 @@
 
   // TODO(owner): Decide on a real form submission endpoint (currently uses client-side mailto: on static hosting).
   // TODO(owner): Render confirmation message once a backend endpoint exists:
-  // "Received. Cyphermeister LLC will reply to the work email provided."
+  // "Received. Cyphermeister will reply to the work email provided."
 
   let organization = $state('');
   let contactName = $state('');
@@ -48,7 +48,7 @@
   <title>Contact Cyphermeister</title>
   <meta
     name="description"
-    content="Request a scoping call with Cyphermeister LLC. Describe the system, the service and the timeline. Do not send credentials or vulnerability details."
+    content="Request a scoping call with Cyphermeister. Describe the system, the service and the timeline. Do not send credentials or vulnerability details."
   />
 </svelte:head>
 
@@ -57,7 +57,7 @@
     <div class="page-hero-inner">
       <h1>Tell Cyphermeister what needs securing</h1>
       <p class="page-sub">
-        Send a short description of the system and the timeline. Cyphermeister LLC will reply with
+        Send a short description of the system and the timeline. Cyphermeister will reply with
         next steps for scoping.
       </p>
     </div>

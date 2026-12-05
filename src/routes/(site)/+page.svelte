@@ -104,7 +104,7 @@
           Security for the AI era, tested like an attacker
         </h1>
         <p class="hero-sub hero-anim hero-anim-2">
-          Cyphermeister LLC helps organizations secure AI systems and the software, infrastructure
+          Cyphermeister helps organizations secure AI systems and the software, infrastructure
           and cryptography around them, through hands-on assessment, red teaming and practical
           policy.
         </p>

@@ -21,7 +21,7 @@
   description="Independent audits of code, architecture and configuration, with a prioritized remediation plan and support for third-party audits."
   h1="Independent security audits that find what scanners miss"
   subhead="Manual, expert review of code, architecture and configuration, backed by AI-assisted analysis and clear remediation steps."
-  intro="Cyphermeister LLC reads the code and the configuration, then reports findings in a prioritized remediation plan. Cyphermeister LLC has been the point of contact for multiple third-party audits."
+  intro="Cyphermeister reads the code and the configuration, then reports findings in a prioritized remediation plan. Cyphermeister has been the point of contact for multiple third-party audits."
   primaryCta={{ label: 'Request an audit quote', href: '/contact' }}
   secondaryCta={{ label: 'Discuss audit readiness', href: '/contact' }}
 />
