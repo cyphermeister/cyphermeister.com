@@ -1,82 +1,100 @@
 <script lang="ts">
-  import { company, legalDocuments } from '$lib/legal';
+  import { LEAD_SERVICES, MORE_SERVICES, SITE } from '$lib/site';
 
-  const navLinks = [
-    { label: 'Services', href: '/#services' },
-    { label: 'About', href: '/#about' },
-    { label: 'Expertise', href: '/#expertise' },
-    { label: 'Contact', href: '/#contact' }
-  ];
+  const companyLinks = [
+    { label: 'Approach', href: '/approach' },
+    { label: 'Insights', href: '/insights' },
+    { label: 'About', href: '/about' },
+    { label: 'Contact', href: '/contact' }
+  ] as const;
 
-  const legalLinks = [legalDocuments.terms, legalDocuments.privacy];
+  const legalLinks = [
+    { label: 'Privacy', href: '/privacy' },
+    { label: 'Terms', href: '/terms' }
+  ] as const;
 </script>
 
 <footer>
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <span class="footer-logo">
-          <span class="logo-mark">//</span> {company.shortName}
-        </span>
-        <p>Architecting the future of distributed systems.</p>
+        <a href="/" class="footer-logo">
+          <span class="logo-mark">//</span> {SITE.shortName}
+        </a>
+        <p class="footer-entity">{SITE.legalName}</p>
+        <p class="footer-email">
+          <a href="mailto:{SITE.contactEmail}" class="mono">{SITE.contactEmail}</a>
+        </p>
       </div>
+
+      <div class="footer-col footer-services">
+        <h4><a href="/services" class="footer-heading-link">Services</a></h4>
+        <ul>
+          {#each LEAD_SERVICES as service}
+            <li><a href={service.href}>{service.name}</a></li>
+          {/each}
+        </ul>
+        <p class="footer-sublabel">More services</p>
+        <ul>
+          {#each MORE_SERVICES as service}
+            <li><a href={service.href}>{service.name}</a></li>
+          {/each}
+        </ul>
+      </div>
+
       <div class="footer-col">
         <h4>Navigation</h4>
         <ul>
-          {#each navLinks as link}
+          {#each companyLinks as link}
             <li><a href={link.href}>{link.label}</a></li>
           {/each}
         </ul>
       </div>
-      <div class="footer-col">
-        <h4>Connect</h4>
-        <ul>
-          <li>
-            <a href={company.githubUrl} target="_blank" rel="noopener noreferrer">GitHub</a>
-          </li>
-          <li>
-            <a href="mailto:{company.contactEmail}">Email</a>
-          </li>
-        </ul>
-      </div>
+
       <div class="footer-col">
         <h4>Legal</h4>
+        <!-- TODO(owner): Replace /privacy and /terms with counsel-drafted text. Privacy must cover the contact form fields and email, including requests for a PGP key or Signal contact. -->
         <ul>
-          {#each legalLinks as doc}
-            <li><a href={doc.path}>{doc.title}</a></li>
+          {#each legalLinks as link}
+            <li><a href={link.href}>{link.label}</a></li>
           {/each}
         </ul>
       </div>
     </div>
+
     <div class="footer-bottom">
-      <p>&copy; {new Date().getFullYear()} {company.legalName}. All rights reserved.</p>
-      <ul class="footer-legal">
-        {#each legalLinks as doc}
-          <li><a href={doc.path}>{doc.title}</a></li>
-        {/each}
-      </ul>
+      <p>{SITE.legalName}</p>
+      <a href="mailto:{SITE.contactEmail}" class="footer-bottom-email mono">
+        {SITE.contactEmail}
+      </a>
     </div>
   </div>
 </footer>
 
 <style>
   footer {
-    padding: 5rem 0 2rem;
+    padding: 5rem 0 2.5rem;
     border-top: 1px solid var(--border);
     margin-top: auto;
   }
 
   .footer-grid {
     display: grid;
-    grid-template-columns: 2fr 1fr 1fr 1fr;
-    gap: 4rem;
+    grid-template-columns: 1.4fr 1.6fr 1fr 0.8fr;
+    gap: 3.5rem;
     margin-bottom: 4rem;
   }
 
   .footer-logo {
+    display: inline-block;
     font-family: var(--font-display);
     font-size: var(--text-xl);
     font-weight: 700;
+    color: var(--text-primary);
+    text-decoration: none;
+  }
+
+  .footer-logo:hover {
     color: var(--text-primary);
   }
 
@@ -85,10 +103,19 @@
     color: var(--accent);
   }
 
-  .footer-brand p {
-    color: var(--text-muted);
-    margin-top: 0.75rem;
+  .footer-entity {
+    color: var(--text-secondary);
+    margin: 0.75rem 0 0.5rem;
     font-size: var(--text-sm);
+  }
+
+  .footer-email {
+    margin: 0;
+    font-size: var(--text-xs);
+  }
+
+  .footer-email a {
+    color: var(--accent);
   }
 
   .footer-col h4 {
@@ -99,6 +126,23 @@
     color: var(--text-muted);
     margin-bottom: 1.25rem;
     font-weight: 400;
+  }
+
+  .footer-heading-link {
+    color: var(--text-muted);
+  }
+
+  .footer-heading-link:hover {
+    color: var(--accent);
+  }
+
+  .footer-sublabel {
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: var(--text-muted);
+    margin: 1.25rem 0 0.75rem;
   }
 
   .footer-col ul {
@@ -137,26 +181,17 @@
     margin: 0;
   }
 
-  .footer-legal {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    display: flex;
-    gap: 1.5rem;
-  }
-
-  .footer-legal a {
+  .footer-bottom-email {
     color: var(--text-muted);
-    transition: color 0.2s ease;
   }
 
-  .footer-legal a:hover {
+  .footer-bottom-email:hover {
     color: var(--accent);
   }
 
   @media (max-width: 900px) {
     .footer-grid {
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: 1.5fr 1fr 1fr;
       gap: 2.5rem;
     }
 
@@ -167,16 +202,17 @@
 
   @media (max-width: 640px) {
     footer {
-      padding: 3rem 0 1.5rem;
+      padding: 3.5rem 0 2rem;
     }
 
     .footer-grid {
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: 1fr;
+      gap: 2rem;
     }
 
     .footer-bottom {
       flex-direction: column;
-      text-align: center;
+      align-items: flex-start;
     }
   }
 </style>
