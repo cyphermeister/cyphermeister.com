@@ -31,7 +31,7 @@ export const LEAD_SERVICES: readonly ServiceItem[] = [
 		href: '/services/ai-security',
 		tier: 'lead',
 		summary:
-			'Cyphermeister LLC designs and tests controls for the AI systems, agents and integrations an organization builds or adopts. Coverage runs from model and prompt risks to the tools, data and services those systems can reach.'
+			'Cyphermeister designs and tests controls for the AI systems, agents and integrations an organization builds or adopts. Coverage runs from model and prompt risks to the tools, data and services those systems can reach.'
 	},
 	{
 		slug: 'ai-red-team-harnesses',
@@ -40,7 +40,7 @@ export const LEAD_SERVICES: readonly ServiceItem[] = [
 		href: '/services/ai-red-team-harnesses',
 		tier: 'lead',
 		summary:
-			'Cyphermeister LLC offers custom, repeatable AI red team harnesses that probe AI systems and code. Human reviewers stay on the highest-value findings.'
+			'Cyphermeister offers custom, repeatable AI red team harnesses that probe AI systems and code. Human reviewers stay on the highest-value findings.'
 	},
 	{
 		slug: 'pentesting',
@@ -49,7 +49,7 @@ export const LEAD_SERVICES: readonly ServiceItem[] = [
 		href: '/services/pentesting',
 		tier: 'lead',
 		summary:
-			'Hands-on testing of applications, APIs, cloud and networks, with findings ranked by exploitability and real impact. Cyphermeister LLC reports what an attacker can actually do, in terms engineers can act on.'
+			'Hands-on testing of applications, APIs, cloud and networks, with findings ranked by exploitability and real impact. Cyphermeister reports what an attacker can actually do, in terms engineers can act on.'
 	},
 	{
 		slug: 'security-audits',

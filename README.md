@@ -1,6 +1,6 @@
 # Cyphermeister Website
 
-Static website for [Cyphermeister LLC](https://cyphermeister.com). Cyphermeister secures AI systems and the software, infrastructure and cryptography around them: hands-on assessment, red teaming and practical policy.
+Static website for [Cyphermeister](https://cyphermeister.com). Cyphermeister secures AI systems and the software, infrastructure and cryptography around them: hands-on assessment, red teaming and practical policy.
 
 ## Tech Stack
 

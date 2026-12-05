@@ -3,8 +3,8 @@
  * Update a value here and both documents stay in sync.
  *
  * Deliberately limited to public-facing business identifiers: the company name,
- * the contact mailbox, and the GitHub organization. Do not add personal names,
- * street addresses, or the state of organization.
+ * the site domain, and the contact mailbox. Do not add personal names, street
+ * addresses, or the state of organization.
  */
 export interface Company {
 	legalName: string;
@@ -12,7 +12,6 @@ export interface Company {
 	siteUrl: string;
 	domain: string;
 	contactEmail: string;
-	githubUrl: string;
 }
 
 export const company: Company = {
@@ -20,8 +19,7 @@ export const company: Company = {
 	shortName: 'Cyphermeister',
 	siteUrl: 'https://cyphermeister.com',
 	domain: 'cyphermeister.com',
-	contactEmail: 'contact@cyphermeister.com',
-	githubUrl: 'https://github.com/cyphermeister'
+	contactEmail: 'contact@cyphermeister.com'
 };
 
 export interface LegalDocumentMeta {
@@ -32,11 +30,11 @@ export interface LegalDocumentMeta {
 }
 
 export const legalDocuments = {
-	terms: { title: 'Terms & Conditions', path: '/terms', lastUpdated: '2026-09-05' },
-	privacy: { title: 'Privacy Policy', path: '/privacy', lastUpdated: '2026-09-05' }
+	terms: { title: 'Terms & Conditions', path: '/terms', lastUpdated: '2026-12-05' },
+	privacy: { title: 'Privacy Policy', path: '/privacy', lastUpdated: '2026-12-05' }
 } satisfies Record<string, LegalDocumentMeta>;
 
-/** Formats an ISO date as, for example, "September 5, 2026". */
+/** Formats an ISO date as, for example, "December 5, 2026". */
 export function formatLegalDate(iso: string): string {
 	return new Intl.DateTimeFormat('en-US', { dateStyle: 'long', timeZone: 'UTC' }).format(
 		new Date(`${iso}T00:00:00Z`)

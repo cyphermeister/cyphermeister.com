@@ -11,7 +11,7 @@
     'An independent firm focused on eight services.',
     'Engineers who build the harnesses and tooling used on engagements.',
     'Academic grounding in statistics and machine learning, applied to security problems.',
-    'Cyphermeister LLC has been the point of contact for multiple third-party audits.'
+    'Cyphermeister has been the point of contact for multiple third-party audits.'
   ] as const;
 
   const working = [
@@ -22,10 +22,10 @@
 </script>
 
 <svelte:head>
-  <title>About Cyphermeister LLC</title>
+  <title>About Cyphermeister</title>
   <meta
     name="description"
-    content="Cyphermeister LLC is an independent security firm focused on eight services. Cyphermeister builds the harnesses and tooling used on engagements."
+    content="Cyphermeister is an independent security firm focused on eight services. Cyphermeister builds the harnesses and tooling used on engagements."
   />
 </svelte:head>
 
@@ -34,7 +34,7 @@
     <div class="page-hero-inner">
       <h1>A specialist security firm for the AI era</h1>
       <p class="page-sub">
-        Cyphermeister LLC pairs research-grade rigor with hands-on engineering to secure systems
+        Cyphermeister pairs research-grade rigor with hands-on engineering to secure systems
         that use and depend on AI.
       </p>
       <div class="page-actions">
@@ -60,7 +60,7 @@
 
       <ScrollReveal delay={100}>
         <div class="detail-card">
-          <h2>What Cyphermeister LLC is</h2>
+          <h2>What Cyphermeister is</h2>
           <ul class="detail-list">
             {#each identity as item}
               <li>{item}</li>
@@ -76,7 +76,7 @@
   <div class="container">
     <ScrollReveal>
       <div class="detail-card working-card">
-        <h2>Working with Cyphermeister LLC</h2>
+        <h2>Working with Cyphermeister</h2>
         <ul class="detail-list">
           {#each working as item}
             <li>{item}</li>
