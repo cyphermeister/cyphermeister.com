@@ -24,7 +24,7 @@
 
 <LegalDocument
   title={legalDocuments.terms.title}
-  description="Terms & Conditions governing use of the Cyphermeister website and Cyphermeister's AI security, red team harness, pentesting, audit, and security services."
+  description="Terms & Conditions governing the Cyphermeister website and AI security, pentesting, audit and related security services, and AI red team harness products."
   lastUpdated={legalDocuments.terms.lastUpdated}
   {sections}
 >
@@ -143,8 +143,10 @@
       {company.legalName}. You may not use them without {company.shortName}'s prior written permission.
     </p>
     <p>
-      Ownership of, and rights in, work product created under an Engagement Agreement are governed
-      exclusively by that agreement.
+      Source code for the Website is made available under an open-source license. That license governs
+      use of the licensed source code; it does not grant any rights in {company.shortName}'s name,
+      logo, or trademarks. Ownership of, and rights in, work product created under an Engagement
+      Agreement are governed exclusively by that agreement.
     </p>
   </section>
 
